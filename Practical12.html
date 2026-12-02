@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Selectors - Tanveer Singh</title>
+  <style>
+    /* Inheritance */
+    body { font-family: Arial, sans-serif; padding: 20px; }
+
+    /* Element Selector */
+    p { color: navy; }
+
+    /* Class Selector */
+    .bio { color: green; }
+
+    /* ID Selector */
+    #imp-note { color: red; font-weight: bold; }
+
+    /* Attribute Selector */
+    a[target="_blank"] { color: orange; font-weight: bold; }
+
+    /* Combined Selector */
+    .card > h2 { border-bottom: 2px solid #1e3a8a; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Student: Tanveer Singh (2610990669)</h2>
+    <p>Normal paragraph with element selector (navy).</p>
+    <p class="bio">Class selector overriding tag selector (green).</p>
+    <p class="bio" id="imp-note">ID selector overriding both tag and class (red).</p>
+
+    <a href="https://github.com/tanveer0202" target="_blank">My GitHub Account (tanveer0202)</a>
+  </div>
+</body>
+</html>
